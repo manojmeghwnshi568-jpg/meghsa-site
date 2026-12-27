@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MEGHSA01 | Crypto Learning Demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#eef4ff;font:16px system-ui,Arial}header{padding:18px 6%;background:#101b2d;border-bottom:1px solid #263650;display:flex;justify-content:space-between;align-items:center}.brand{font-size:23px;font-weight:800}.brand span{color:#76a9ff}.pill{border:1px solid #354966;border-radius:30px;padding:7px 12px;color:#cbd8eb}.wrap{max-width:1050px;margin:auto;padding:30px 18px}.notice{background:#332a17;color:#ffe5a4;border:1px solid #80652d;border-radius:12px;padding:13px;font-size:14px}.hero{padding:30px 0}.eyebrow{color:#22c58b;font-weight:700;letter-spacing:1px;font-size:12px}h1{font-size:clamp(32px,6vw,52px);line-height:1.08;margin:10px 0}.muted{color:#9aabc2}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#121d30;border:1px solid #263650;border-radius:16px;padding:18px}.card h3{margin:0 0 7px}.price{font-size:22px;font-weight:750}.green{color:#22c58b}.red{color:#ff6b78}.two{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin-top:18px}label{display:block;color:#9aabc2;font-size:13px;margin:12px 0 6px}input,select{width:100%;padding:12px;border-radius:9px;border:1px solid #354966;background:#0b1628;color:white;font-size:16px}button{margin-top:14px;width:100%;padding:12px;border:0;border-radius:9px;background:#76a9ff;color:#071326;font-weight:800;font-size:15px}footer{text-align:center;color:#9aabc2;padding:30px 12px;font-size:13px}@media(max-width:700px){.cards,.two{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="brand">MEGHSA<span>01</span></div><div class="pill">Crypto Demo · EN / हिंदी</div></header>
+<main class="wrap">
+<div class="notice"><b>DEMO ONLY:</b> Sample prices and simulated calculations. No real deposits, withdrawals, wallets, orders or crypto transactions.</div>
+<section class="hero"><div class="eyebrow">CRYPTO LEARNING PLATFORM</div><h1>Learn crypto.<br><span style="color:#76a9ff">Practise safely.</span></h1><p class="muted">Explore example market prices and practise a pretend order without risking real money.</p></section>
+<div class="cards">
+<div class="card"><div class="muted">Bitcoin · BTC</div><div class="price">₹56,00,000</div><div class="green">Sample +2.4%</div></div>
+<div class="card"><div class="muted">Ethereum · ETH</div><div class="price">₹2,90,000</div><div class="green">Sample +1.1%</div></div>
+<div class="card"><div class="muted">Solana · SOL</div><div class="price">₹12,500</div><div class="red">Sample −0.8%</div></div>
+</div>
+<div class="two"><section class="card"><h3>Demo portfolio</h3><div class="muted">Illustrative balance only</div><div class="price">₹1,00,000.00</div><p class="muted">This is not money held in an account.</p></section>
+<section class="card"><h3>Practice calculator</h3><label for="amount">Example amount (INR)</label><input id="amount" type="number" min="1" placeholder="e.g. 1000"><label for="asset">Asset</label><select id="asset"><option value="5600000">Bitcoin (BTC)</option><option value="290000">Ethereum (ETH)</option><option value="12500">Solana (SOL)</option></select><button onclick="calc()">Calculate example quantity</button><p id="out" class="muted" aria-live="polite">No order will be placed.</p></section></div>
+<section class="card" style="margin-top:16px"><h3>Important risk notice</h3><p class="muted">Crypto-assets are highly volatile and may result in substantial or total loss. This independent educational prototype is not an exchange, broker, investment adviser or government-approved platform. Real-money services require appropriate legal, regulatory, security and compliance review before launch.</p></section>
+</main><footer>© 2026 MEGHSA01 · Educational demo only</footer>
+<script>function calc(){let a=Number(document.getElementById('amount').value),p=Number(document.getElementById('asset').value),o=document.getElementById('out');if(!a||a<1){o.textContent='Please enter an amount greater than zero.';return}o.textContent='Example quantity: '+(a/p).toFixed(8)+' units. Sample calculation only; nothing was bought or sold.'}</script>
+</body></html>
